@@ -109,7 +109,7 @@ graph TD
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/your-username/smart-campus-digital-twin.git
+   git clone https://github.com/MayankkChaurasia/smart-campus-digital-twin.git
    cd smart-campus-digital-twin
    ```
 
