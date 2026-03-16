@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+# Add your specific ML/Vision libraries here
+# opencv-python-headless
+# scikit-learn
+# pandas
+# numpy

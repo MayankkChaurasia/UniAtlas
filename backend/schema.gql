@@ -1,0 +1,61 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type AnalyticsDto {
+  classroomUtilization: Float!
+  energyConsumption: Float!
+  parkingAvailability: Float!
+  totalStudentsOnCampus: Float!
+}
+
+type BuildingDto {
+  code: String!
+  id: ID!
+  latitude: Float!
+  longitude: Float!
+  name: String!
+  rooms: [RoomDto!]
+}
+
+type CrowdAnalyticsDto {
+  building: BuildingDto
+  densityLevel: Float!
+  id: ID!
+  timestamp: String!
+  unusualActivity: Boolean!
+}
+
+type Query {
+  getBuildings: [BuildingDto!]!
+  getCrowdAnalytics: [CrowdAnalyticsDto!]!
+  getDashboardAnalytics: AnalyticsDto!
+  getRooms: [RoomDto!]!
+  getSensorData: [SensorDataDto!]!
+  getUsers: [UserDto!]!
+  hello: String!
+}
+
+type RoomDto {
+  building: BuildingDto
+  capacity: Float!
+  id: ID!
+  name: String!
+  roomType: String!
+}
+
+type SensorDataDto {
+  building: BuildingDto
+  id: ID!
+  room: RoomDto
+  timestamp: String!
+  type: String!
+  value: Float!
+}
+
+type UserDto {
+  email: String!
+  id: ID!
+  name: String!
+  role: String!
+}
